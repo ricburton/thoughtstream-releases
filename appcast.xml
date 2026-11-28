@@ -10,6 +10,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <language>en</language>
         <item>
             <title>0.9.0</title>
+            <pubDate>Sat, 28 Nov 2026 11:08:20 -0700</pubDate>
+            <link>https://github.com/ricburton/thoughtstream-releases/releases/tag/v0.9.0-b31</link>
+            <sparkle:channel>beta</sparkle:channel>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description><![CDATA[<h2>ThoughtStream 0.9.0 Beta</h2><p>Build 31. Signed and notarized Mac beta with secure in-app updates.</p>]]></description>
+            <enclosure url="https://github.com/ricburton/thoughtstream-releases/releases/download/v0.9.0-b31/ThoughtStream-0.9.0-31-Apple-Silicon.zip" length="201811247" type="application/octet-stream" sparkle:edSignature="45V0qaIMdVUx6szzImk9UUA3TKdhIH63R7CPgsDgKlNo9i3Zul6sgTG9IWTq71fPmODmfA7to/3dRlHnNZAnAA=="/>
+        </item>
+        <item>
+            <title>0.9.0</title>
             <pubDate>Fri, 27 Nov 2026 10:38:58 -0700</pubDate>
             <link>https://github.com/ricburton/thoughtstream-releases/releases/tag/v0.9.0-b30</link>
             <sparkle:channel>beta</sparkle:channel>
@@ -32,21 +44,9 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
             <description><![CDATA[<h2>ThoughtStream 0.9.0 Beta</h2><p>Build 27. Signed and notarized Mac beta with secure in-app updates.</p>]]></description>
             <enclosure url="https://github.com/ricburton/thoughtstream-releases/releases/download/v0.9.0-b27/ThoughtStream-0.9.0-27-Apple-Silicon.zip" length="201305901" type="application/octet-stream" sparkle:edSignature="4YnRC5ByrAjehX/e+2uCOEp59orGXWCBQQWD2bTX2aEakSyayIjL8WNJ8eDTCx2Bj/mXWevlro8qW4q2jkzdAg=="/>
         </item>
-        <item>
-            <title>0.9.0</title>
-            <pubDate>Sun, 25 Oct 2026 20:08:54 -0700</pubDate>
-            <link>https://github.com/ricburton/thoughtstream-releases/releases/tag/v0.9.0-b26</link>
-            <sparkle:channel>beta</sparkle:channel>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>0.9.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description><![CDATA[<h2>ThoughtStream 0.9.0 Beta</h2><p>Build 26. Signed and notarized Mac beta with secure in-app updates.</p>]]></description>
-            <enclosure url="https://github.com/ricburton/thoughtstream-releases/releases/download/v0.9.0-b26/ThoughtStream-0.9.0-26-Apple-Silicon.zip" length="201252242" type="application/octet-stream" sparkle:edSignature="H+z4vRzQjAxdANjFvq8Iy+oX6HhA+pvXRI6QxO+YhfeRQYuqyMQcD4oNHT/ozEG3VRfr7ik5aRpc0SQQynnzDQ=="/>
-        </item>
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: 6l3ljkgXD61N2tsqwomg8MmMTP2xYKZiE/LuKNdAMNYibBX3ccE/dkA6Adcu8yK7/54xN5RgTC/auX+orhiGBA==
+edSignature: lOhMakzY6EzC88VA11mb4tmA3z1F1ukJgp8S884YfYv6461tP0CzMYyZCvbz2vjDsR9O47OBZkik0CqzxqEyAQ==
 length: 3754
 -->
